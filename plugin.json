@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "author": "YOUR_NAME",
+    "author": "suppcuti",
     "description": "My vBook extensions"
   },
   "data": [
     {
       "name": "HentaiRead",
       "author": "vBook",
-      "path": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/master/hentairead/plugin.zip",
+      "path": "https://raw.githubusercontent.com/suppcuti/vbook-ext-suppcuti/master/hentairead/plugin.zip",
       "version": 10,
       "source": "https://hentairead.com",
-      "icon": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/master/hentairead/icon.png",
+      "icon": "https://raw.githubusercontent.com/suppcuti/vbook-ext-suppcuti/master/hentairead/icon.png",
       "description": "Read manga on HentaiRead",
       "type": "comic",
       "locale": "en_US",
